@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "speech": {
+    "word-0": {
+      "src": "word-0-447e441b85ca0735.mp3",
+      "sha256": "447e441b85ca07353835935b4db1f606a371354c2f8f1e45fb6fa916573d294c",
+      "duration": 0.94,
+      "peak_dbfs": -8.7,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-1": {
+      "src": "word-1-edb71046e234f9e6.mp3",
+      "sha256": "edb71046e234f9e6d0cda9c27b58dc2572f335901eb4480c3e558b84abeddcf6",
+      "duration": 0.89,
+      "peak_dbfs": -7.8,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-2": {
+      "src": "word-2-8ac1f20357b05a70.mp3",
+      "sha256": "8ac1f20357b05a70da6f09c8a32c0d31cc4a583eec33c62c24d5f274ee5a8783",
+      "duration": 0.96,
+      "peak_dbfs": -8.8,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-3": {
+      "src": "word-3-73918ef1c430a25b.mp3",
+      "sha256": "73918ef1c430a25beadaf7cae277163047f7102814c3a19720708d88f0efc5f0",
+      "duration": 1.01,
+      "peak_dbfs": -8.6,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-4": {
+      "src": "word-4-013e2c408625a1e4.mp3",
+      "sha256": "013e2c408625a1e4aa6c93aebc653706f3afd9d38e389735b809fc5761b6e972",
+      "duration": 0.82,
+      "peak_dbfs": -8.3,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-5": {
+      "src": "word-5-5e91fd9a2e4ccbd3.mp3",
+      "sha256": "5e91fd9a2e4ccbd35fd6cff742864d3ad0019486691c44d9b9963109a56eb37b",
+      "duration": 0.86,
+      "peak_dbfs": -8.7,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-6": {
+      "src": "word-6-007de4b5ffb555bb.mp3",
+      "sha256": "007de4b5ffb555bb99d7f99c5905c4abd3656b0b5a695ef190d86e31808821ae",
+      "duration": 0.89,
+      "peak_dbfs": -8.6,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-7": {
+      "src": "word-7-e6f8c904bcca9f71.mp3",
+      "sha256": "e6f8c904bcca9f710c24deb5c470fb83934d4d6982c2f7f5ea640b6d786385c0",
+      "duration": 0.91,
+      "peak_dbfs": -7.1,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-8": {
+      "src": "word-8-8b2b9eba368d3f0c.mp3",
+      "sha256": "8b2b9eba368d3f0c6829f1026a709be414d68272ed1e3b6816dd06f1d68e8b9d",
+      "duration": 1.15,
+      "peak_dbfs": -5.6,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-9": {
+      "src": "word-9-4fa8691c7a2d3f54.mp3",
+      "sha256": "4fa8691c7a2d3f54c0087d367bd88f48e370926fc19687148d8b87f87ddf8fcb",
+      "duration": 0.84,
+      "peak_dbfs": -6.7,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-10": {
+      "src": "word-10-a3464ecf806953d5.mp3",
+      "sha256": "a3464ecf806953d5e8e8c1c26dc531c58371b519bf704b34404010ca2197b8c3",
+      "duration": 1.13,
+      "peak_dbfs": -7.7,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-11": {
+      "src": "word-11-88c347e0390b9097.mp3",
+      "sha256": "88c347e0390b9097461118b7744e292109f29358a3ebe566d8551b302706a4bd",
+      "duration": 1.1,
+      "peak_dbfs": -5.6,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-12": {
+      "src": "word-12-b1dceafef7bb2095.mp3",
+      "sha256": "b1dceafef7bb20950af2aefd9f24d4002277815b31b8d9c9cfc80b794a267818",
+      "duration": 1.01,
+      "peak_dbfs": -6.8,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-13": {
+      "src": "word-13-39707ef1730b4827.mp3",
+      "sha256": "39707ef1730b48270a4c21ab90ad7057e8fe737485f86fc95a47240978e0c221",
+      "duration": 1.18,
+      "peak_dbfs": -5.8,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "word-14": {
+      "src": "word-14-ec87edff573bab89.mp3",
+      "sha256": "ec87edff573bab89407c2bc6b3e7dbdecd5e419d42dfab7f911659199f234e08",
+      "duration": 1.2,
+      "peak_dbfs": -8.1,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "order-0": {
+      "src": "order-0-714aed4790351223.mp3",
+      "sha256": "714aed4790351223f2166170bd2c1d8e025edee7902cdebe800c6c408037595b",
+      "duration": 3.74,
+      "peak_dbfs": -9.2,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-1": {
+      "src": "order-1-0b6f2ddb28f2f017.mp3",
+      "sha256": "0b6f2ddb28f2f017a3602b2322e8af5a1934352f34cc47ebf98ce9634cc232cb",
+      "duration": 4.03,
+      "peak_dbfs": -8.9,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-2": {
+      "src": "order-2-c296a6bb5f3637bc.mp3",
+      "sha256": "c296a6bb5f3637bc8791b5ee11a82fbc66886fc2c830a3306cb53439bede894e",
+      "duration": 5.66,
+      "peak_dbfs": -9.4,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-3": {
+      "src": "order-3-d97991ca5afea4e9.mp3",
+      "sha256": "d97991ca5afea4e9d7dbbe41ab4ed39097e7d5d0e911a69eece5f242a3313527",
+      "duration": 5.26,
+      "peak_dbfs": -9.9,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-4": {
+      "src": "order-4-ba1822db0aa4ed58.mp3",
+      "sha256": "ba1822db0aa4ed5812e1b1121377e58e2ec12e518a3385ecc48871b70f4e3808",
+      "duration": 6.48,
+      "peak_dbfs": -7.7,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-5": {
+      "src": "order-5-7a3d58137b727c94.mp3",
+      "sha256": "7a3d58137b727c9415dd05799f2f04606e1e219501714a656102b4b8e73ccb4c",
+      "duration": 5.9,
+      "peak_dbfs": -9.1,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-6": {
+      "src": "order-6-155f413cd97e02af.mp3",
+      "sha256": "155f413cd97e02af94eb9b743ca935f9e9e6b854e9257e4eb8d0a94002ab35cb",
+      "duration": 5.14,
+      "peak_dbfs": -9.2,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-7": {
+      "src": "order-7-7705880c6ceb6cba.mp3",
+      "sha256": "7705880c6ceb6cba2253cf0b4a4d29c63e167849ce923730158f4b2e29e05c57",
+      "duration": 5.26,
+      "peak_dbfs": -8.5,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-8": {
+      "src": "order-8-24621f8eda613e10.mp3",
+      "sha256": "24621f8eda613e10f5d9a046509a91ddd275d6553075d171a133769a68c2676d",
+      "duration": 7.66,
+      "peak_dbfs": -7.8,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-9": {
+      "src": "order-9-7cabe08d2014627f.mp3",
+      "sha256": "7cabe08d2014627f46c49fd90ddad716ea9efd01d3ba57660e63d63aa4f1302f",
+      "duration": 7.06,
+      "peak_dbfs": -8.8,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "order-10": {
+      "src": "order-10-ea479b65d83c1bd4.mp3",
+      "sha256": "ea479b65d83c1bd4e1cf01c32029bf3983c64e72baa40b10e2d87adea199b447",
+      "duration": 7.46,
+      "peak_dbfs": -8.1,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "p-0": {
+      "src": "p-0-d0ea4ae8730e7531.mp3",
+      "sha256": "d0ea4ae8730e7531dec95d761774c8d0a3402b6d3a94c81df358e7216b1b7677",
+      "duration": 2.54,
+      "peak_dbfs": -5.8,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "p-1": {
+      "src": "p-1-0eda16fea42b68e4.mp3",
+      "sha256": "0eda16fea42b68e43cb052ef3d3a38fd65f410d6ee0224b69f4ea104c5b7ebe2",
+      "duration": 2.5,
+      "peak_dbfs": -8.2,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "p-2": {
+      "src": "p-2-7c0af5e44881b651.mp3",
+      "sha256": "7c0af5e44881b651e8b4a44da371fdc50239a774496798010d7f40d8aa4b45d0",
+      "duration": 1.85,
+      "peak_dbfs": -6.8,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "p-3": {
+      "src": "p-3-d5f35f15b59a27bb.mp3",
+      "sha256": "d5f35f15b59a27bb0629201081d219e9eeb7062f44fa41cf2fef6aa4a7d22f24",
+      "duration": 2.54,
+      "peak_dbfs": -7.8,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "p-4": {
+      "src": "p-4-662c5247eb8f738f.mp3",
+      "sha256": "662c5247eb8f738fa31d81fdcf21e8564cc275e4cbd8a2fba71442911f38a64c",
+      "duration": 1.54,
+      "peak_dbfs": -5.3,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "p-5": {
+      "src": "p-5-47fec30863e79598.mp3",
+      "sha256": "47fec30863e79598194ec81208aa94ba3752e006d399f9d736385a3556742dc5",
+      "duration": 2.04,
+      "peak_dbfs": -5.4,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "p-6": {
+      "src": "p-6-57a2fdbf35f020d8.mp3",
+      "sha256": "57a2fdbf35f020d8f1131523159b3777bf0155d35ee5cb40037408a46af36dd1",
+      "duration": 2.14,
+      "peak_dbfs": -6.9,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "again-6": {
+      "src": "again-6-6021e3ab5fe7dfce.mp3",
+      "sha256": "6021e3ab5fe7dfced81798b5a3659e7eb45194445e6f37dbbd6165d821c3b3c4",
+      "duration": 2.11,
+      "peak_dbfs": -6.9,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "p-7": {
+      "src": "p-7-f7bf6d67007f0743.mp3",
+      "sha256": "f7bf6d67007f07430de442b4be4a3fa021343d8c8c5f2e7ba311d8b02b6d3f83",
+      "duration": 2.16,
+      "peak_dbfs": -6.7,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "again-7": {
+      "src": "again-7-052ecb9c95794300.mp3",
+      "sha256": "052ecb9c95794300a21ae714a3b029f0bad866b9c56a2d3ce3b51216e9bea926",
+      "duration": 1.92,
+      "peak_dbfs": -8.7,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "crew-0": {
+      "src": "crew-0-4f09e2698168f3b1.mp3",
+      "sha256": "4f09e2698168f3b14ad9eff64fd703105b01f60740b7eb7804b07c595c7d9abd",
+      "duration": 2.45,
+      "peak_dbfs": -5.5,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "guest-0": {
+      "src": "guest-0-1998ef3a6398e35c.mp3",
+      "sha256": "1998ef3a6398e35ce3155bbfdaaf79f51bf0b2b9d7de571ba5dc4bf3b2c1565c",
+      "duration": 2.14,
+      "peak_dbfs": -6.3,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "crew-1": {
+      "src": "crew-1-2f99d99f15b06095.mp3",
+      "sha256": "2f99d99f15b060959d5d4faee810e48651816f5e859fe1cf5646f4c3b78981e1",
+      "duration": 2.28,
+      "peak_dbfs": -6.9,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "guest-1": {
+      "src": "guest-1-82693281d132f7d0.mp3",
+      "sha256": "82693281d132f7d0d011813d5cf3b8930bfe0a1e1a1cbc6ed22d3438d7ac0760",
+      "duration": 2.52,
+      "peak_dbfs": -5.9,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "crew-2": {
+      "src": "crew-2-58532df4d2bbcb5b.mp3",
+      "sha256": "58532df4d2bbcb5bdca876e258d7800664bb8cd3fb280bc3e8409c2d12a492ad",
+      "duration": 2.38,
+      "peak_dbfs": -7.1,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "guest-2": {
+      "src": "guest-2-9e040c66d5b32b54.mp3",
+      "sha256": "9e040c66d5b32b546ea194edae864e33f273b877da8ee8004f212c1013ac346a",
+      "duration": 1.9,
+      "peak_dbfs": -7.3,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "crew-3": {
+      "src": "crew-3-d5fe6887a0ead785.mp3",
+      "sha256": "d5fe6887a0ead7856adf16ae9913727c9cd05a2b3b7a227e63118d340f3c44e9",
+      "duration": 3.77,
+      "peak_dbfs": -6.8,
+      "lang": "en-gb",
+      "reviewed": false
+    },
+    "guest-3": {
+      "src": "guest-3-32a87aebdf1770c4.mp3",
+      "sha256": "32a87aebdf1770c4b630edc611fef1cbe2b1e13c7c6271eb553005edb2d18f42",
+      "duration": 2.57,
+      "peak_dbfs": -5.1,
+      "lang": "en-us",
+      "reviewed": false
+    },
+    "farewell": {
+      "src": "farewell-0b45a38a2a2a9a16.mp3",
+      "sha256": "0b45a38a2a2a9a1600c9acdea418cb605a6062d9f95a6e6e311c7a5b463786b3",
+      "duration": 3.41,
+      "peak_dbfs": -4.9,
+      "lang": "en-gb",
+      "reviewed": false
+    }
+  },
+  "tracks": {},
+  "sfx": []
+}
