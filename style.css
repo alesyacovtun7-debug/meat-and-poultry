@@ -67,12 +67,10 @@ button { transition: background-color .16s, color .16s, border-color .16s, box-s
 }
 .header-inner { min-height: 77px; }
 .brand { display: flex; align-items: center; gap: .76rem; min-width: 0; padding: 0; border: 0; background: transparent; text-align: left; }
-.brand-mark {
-  display: grid; grid-auto-flow: column; align-items: baseline; padding: .6rem .63rem;
-  background: var(--forest); color: var(--paper); border-radius: .38rem;
-  font: 700 1.26rem/.95 var(--display); letter-spacing: -.08em;
+.brand-logo {
+  display: block; width: 3.5rem; height: auto; aspect-ratio: 1;
+  flex: 0 0 auto; border-radius: 50%; object-fit: contain;
 }
-.brand-mark span, .shopper-card-top b span { color: var(--lime); }
 .brand-name { color: var(--forest); font: 400 1.23rem/1.08 var(--display); white-space: nowrap; }
 .brand-name span { display: block; color: var(--muted); font: 600 .66rem/1.25 var(--body); margin-top: .26rem; }
 .header-actions { display: flex; align-items: center; gap: clamp(.45rem, 1.6vw, 1.55rem); }
@@ -87,8 +85,8 @@ button { transition: background-color .16s, color .16s, border-color .16s, box-s
 .muted .sound-icon::after { top: 7px; bottom: auto; inset-inline: 6px 0; height: 1.5px; border: 0; background: currentColor; transform: rotate(-46deg); }
 .teacher-link { white-space: nowrap; background: transparent; }
 .site-footer { padding: 1rem 0 1.55rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .83rem; }
-.site-footer > div { display: flex; align-items: baseline; gap: .8rem; }
-.site-footer b { color: var(--green); font: 700 1.05rem var(--display); }
+.site-footer > div { display: flex; align-items: center; gap: .8rem; }
+.site-footer .brand-logo, .printer .brand-logo { width: 2rem; }
 .noscript { text-align: center; padding: 22px; }
 .announcement-toast {
   position: fixed; z-index: 9; inset: auto auto 4.35rem 50%; transform: translateX(-50%);
@@ -113,7 +111,8 @@ button { transition: background-color .16s, color .16s, border-color .16s, box-s
   display: flex; align-items: center; gap: .66rem; color: #e2eab6; font-size: .74rem; font-weight: 750;
   letter-spacing: .19em; text-transform: uppercase; margin-bottom: 1.23rem;
 }
-.hero-kicker span, .hero-caption span { width: .37em; height: .37em; flex: 0 0 .37em; border-radius: 50%; background: currentColor; }
+.hero-kicker .brand-logo { width: 2.85rem; }
+.hero-caption span { width: .37em; height: .37em; flex: 0 0 .37em; border-radius: 50%; background: currentColor; }
 .hero h1 { font-size: clamp(2.6rem, 6.07vw, 6.05rem); line-height: .9; letter-spacing: -.084em; }
 .hero-tagline { font: italic 400 clamp(1.35rem, 2.2vw, 2rem)/1.2 var(--display); margin-top: 1.25rem; color: #edf1cd; }
 .hero-description { margin-top: .74rem; max-width: 31rem; color: #edf0e4; font-size: .96rem; }
@@ -360,7 +359,6 @@ progress::-moz-progress-bar { background: #567750; border-radius: 10px; }
   padding: .85rem .88rem 1.72rem; border-radius: .65rem .65rem .38rem .38rem; border: 1px solid #657269; box-shadow: 0 9px 30px #111a1490;
 }
 .printer::after { content: ""; position: absolute; inset: auto 8% .18rem; height: .32rem; background: #111a15; border-radius: 2rem; box-shadow: 0 1px 0 #566357; }
-.printer b { font: 700 1.05rem var(--display); }
 .printer span { font: 700 .66rem var(--mono); letter-spacing: .1em; }
 .printing-area { overflow: hidden; padding: 0 .25rem 1rem; }
 .receipt-paper {
@@ -432,9 +430,8 @@ select, .teacher-settings input:not([type="checkbox"]), .teacher-product input {
 .final-message .eyebrow { color: #dfebaa; letter-spacing: .14em; }
 .final-message p:not(.eyebrow) { font-size: clamp(1rem, 2.4vw, 1.4rem); margin: .68rem 0 1.2rem; }
 .shopper-card { color: var(--forest); background: linear-gradient(132deg, #ecefcf 7%, #d8e3ab 49%, #f4efcf 90%); border-radius: .9rem; box-shadow: inset 0 0 0 1px #faf9df, 0 11px 29px #0d1c155e; padding: clamp(.82rem, 2.6vw, 1.9rem); }
-.shopper-card-top { display: flex; align-items: baseline; justify-content: space-between; gap: .32rem; border-bottom: 1px solid #79886775; padding-bottom: .55rem; font-size: .78rem; letter-spacing: .06em; font-weight: 800; }
-.shopper-card-top b { font: 700 1.35rem var(--display); letter-spacing: -.05em; }
-.shopper-card-top b span { color: var(--green); }
+.shopper-card-top { display: flex; align-items: center; justify-content: space-between; gap: .32rem; border-bottom: 1px solid #79886775; padding-bottom: .55rem; font-size: .78rem; letter-spacing: .06em; font-weight: 800; }
+.shopper-card-top .brand-logo { width: 2.75rem; }
 .shopper-card-chip { height: 1.63rem; width: 2.16rem; border: 1px solid #817657; border-radius: .3rem; margin-top: .67rem; background: repeating-linear-gradient(90deg, #c9bc75, #c9bc75 6px, #ddd191 7px, #ddd191 9px); }
 .shopper-card h2 { margin: .64rem 0 .59rem; }
 .shopper-card dl > div { display: flex; justify-content: space-between; gap: .2rem; padding: .24rem 0; font-size: .88rem; }
@@ -476,7 +473,7 @@ dialog p { margin-block: .5rem .95rem; color: var(--muted); }
   .header-inner, .screen, .site-footer { width: calc(100% - 28px); }
   .header-inner { min-height: 63px; gap: .42rem; }
   .brand { gap: .37rem; }
-  .brand-mark { font-size: 1.05rem; padding: .51rem .44rem; }
+  .brand > .brand-logo { width: 2.85rem; }
   .brand-name { display: none; }
   .header-actions { gap: .5rem; }
   .nav-button { gap: .2rem; font-size: .76rem; padding-inline: .12rem; }

@@ -283,6 +283,10 @@ function initialise() {
       + (eager ? '' : ' loading="lazy"') + '>';
   }
 
+  function brandLogo() {
+    return '<img class="brand-logo" src="assets/chicken-or-fish-logo.png" alt="Chicken or Fish" width="48" height="48">';
+  }
+
   function navigation(next, markup, focus = true) {
     window.speechSynthesis?.cancel();
     clearInterval(timerId);
@@ -339,7 +343,7 @@ function initialise() {
     }).join('');
     navigation('home',
       '<section class="hero" aria-labelledby="hero-title"><div class="hero-content">'
-      + '<p class="hero-kicker"><span></span> GURU Supermarket</p>'
+      + '<p class="hero-kicker">' + brandLogo() + ' GURU Supermarket</p>'
       + '<h1 id="hero-title" tabindex="-1">Meat and<br>Poultry</h1>'
       + '<p class="hero-tagline">Shop smart. Speak English.</p>'
       + '<p class="hero-description">Five shopping trips to practise everyday English in a British supermarket.</p>'
@@ -747,7 +751,7 @@ function initialise() {
     const campaignComplete = progress.completed.length === LEVELS.length;
     const nextLevel = trip.teacherOptions ? 'teacher' : trip.task.id < LEVELS.length ? 'next' : 'final';
     navigation('receipt', levelHeading('receipt')
-      + '<div class="receipt-grid"><section class="receipt-station" aria-label="Receipt printer"><div class="printer"><b>GURU</b><span>RECEIPT PRINTER</span></div>'
+      + '<div class="receipt-grid"><section class="receipt-station" aria-label="Receipt printer"><div class="printer">' + brandLogo() + '<span>RECEIPT PRINTER</span></div>'
       + '<div class="printing-area">' + receiptMarkup(receipt) + '</div></section><div class="after-shop">'
       + '<section class="result-panel"><div class="result-mark" aria-hidden="true">✓</div><h2>Payment Approved</h2><p>' + h(completion) + '</p>'
       + '<p class="result-detail">Paid ' + money(receipt.total) + (receipt.method === 'card' ? ' by card.' : ' in cash.') + '</p>'
@@ -858,7 +862,7 @@ function initialise() {
     navigation('final', '<section class="final-screen"><div class="final-message"><p class="eyebrow">GURU SUPERMARKET</p>'
       + '<h1 tabindex="-1">Shopping Challenge Completed</h1><p>You can now shop in English!</p>'
       + '<div class="button-row"><button class="button button-lime" type="button" data-action="levels">Shop Again</button></div></div>'
-      + '<article class="shopper-card"><div class="shopper-card-top"><b>GURU<span>.</span></b><span>SHOPPER CARD</span></div>'
+      + '<article class="shopper-card"><div class="shopper-card-top">' + brandLogo() + '<span>SHOPPER CARD</span></div>'
       + '<div class="shopper-card-chip" aria-hidden="true"></div><h2>GURU Shopper</h2>'
       + '<dl>' + stats().map(([label, value]) => '<div><dt>' + label + '</dt><dd>' + value + '</dd></div>').join('')
       + '</dl></article></section>');
